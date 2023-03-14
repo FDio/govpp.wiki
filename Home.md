@@ -14,5 +14,5 @@ Welcome to the govpp wiki!
 
 ## References
 
-- [💻 Examples](https://github.com/FDio/govpp/tree/master/examples)
+- [Examples](https://github.com/FDio/govpp/tree/master/examples)
 - [Go Docs](https://pkg.go.dev/go.fd.io/govpp)
