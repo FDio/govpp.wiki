@@ -6,7 +6,7 @@
 
 ## General Info
 
-### Community
+### Community Meeting
 
 - [📣 GoVPP Community Meeting](https://github.com/FDio/govpp/discussions/46)
 - [📓 Meeting Minutes](https://github.com/FDio/govpp/discussions/46#discussioncomment-4789839)
